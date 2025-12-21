@@ -1,5 +1,3 @@
-# 💫 About Me:
-Hello! My name is Issam, and I am currently studying Artificial Intelligence (AI)
 
 
 # 💻 Tech Stack:
