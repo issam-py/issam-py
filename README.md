@@ -1,10 +1,10 @@
-﻿<div align="center">
+<div align="center">
 
-<img src="assets/banner.gif" alt="ISSAM â€” Cybersecurity Ã— Full-Stack Developer" width="100%" />
+<img src="assets/banner.gif" alt="ISSAM — Cybersecurity × Full-Stack Developer" width="100%" />
 
-### Cybersecurity Ã— Full-Stack Developer
+### Cybersecurity × Full-Stack Developer
 
-I design and build **secure, production-grade web platforms** â€” from data models and concurrency invariants to polished, accessible interfaces.
+I design and build **secure, production-grade web platforms** — from data models and concurrency invariants to polished, accessible interfaces.
 
 [![Email](https://img.shields.io/badge/Email-issamdbg@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:issamdbg@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-issam-py-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/issam-py)
@@ -13,50 +13,50 @@ I design and build **secure, production-grade web platforms** â€” from data
 
 ---
 
-## ðŸ›¡ï¸ Flagship Project
+## 🛡️ Flagship Project
 
-### [SentinelOps](https://github.com/issamdbg/sentinelops) â€” Secure Vulnerability & Log Analysis Platform
+### [SentinelOps](https://github.com/issamdbg/sentinelops) — Secure Vulnerability & Log Analysis Platform
 
 > A self-hosted, defensive-security platform ("mini SIEM") where security teams register assets, ingest vulnerability scan results and application logs, and triage findings through an RBAC-protected dashboard with a tamper-evident audit trail.
 
-- **Vulnerability management** â€” CVSS 4.0 scoring, OWASP Top 10:2025 mapping, deduplication, SLA tracking
-- **Log anomaly detection** â€” brute-force, impossible-travel, privilege-escalation and rate-anomaly rules
-- **Security engineering** â€” OAuth2 + JWT rotation, TOTP MFA, RBAC, hash-chained audit log, STRIDE threat model
-- **Stack:** `FastAPI` Â· `Next.js 16` Â· `React 19` Â· `PostgreSQL 18` Â· `Redis 8` Â· `Docker` Â· `GitHub Actions`
+- **Vulnerability management** — CVSS 4.0 scoring, OWASP Top 10:2025 mapping, deduplication, SLA tracking
+- **Log anomaly detection** — brute-force, impossible-travel, privilege-escalation and rate-anomaly rules
+- **Security engineering** — OAuth2 + JWT rotation, TOTP MFA, RBAC, hash-chained audit log, STRIDE threat model
+- **Stack:** `FastAPI` · `Next.js 16` · `React 19` · `PostgreSQL 18` · `Redis 8` · `Docker` · `GitHub Actions`
 
-> ðŸš§ **In development** â€” architecture, security roadmap and threat model are documented in the repository.
+> 🚧 **In development** — architecture, security roadmap and threat model are documented in the repository.
 
 ---
 
-## ðŸš€ Full-Stack Portfolio
+## 🚀 Full-Stack Portfolio
 
 Ten production-grade TypeScript monorepos, each built around a hard engineering problem: **data integrity, concurrency, security and privacy**.
 
 | Project | Engineering Highlights | Core Stack |
 | :--- | :--- | :--- |
-| **[TeamForge](https://github.com/issamdbg/teamforge)**<br>Multi-tenant project management & collaboration | Hard tenant isolation Â· optimistic concurrency control Â· transactional issue numbering Â· outbox + BullMQ notifications | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO |
-| **[MarketNest](https://github.com/issamdbg/marketnest)**<br>Inventory-aware e-commerce & idempotent payments | Atomic stock reservation Â· server-reconciled pricing Â· idempotent payment webhooks Â· exact minor-unit money | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
-| **[TalentBridge](https://github.com/issamdbg/talentbridge)**<br>Structured recruiting & candidate pipeline | Multi-sided RBAC Â· collision-free interview scheduling Â· blind peer scorecards Â· GDPR erasure & export | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
-| **[Ledgerly](https://github.com/issamdbg/ledgerly)**<br>Reconciled personal budgeting & finance tracking | Double-entry ledger in integer minor units Â· transfer neutrality Â· CSV deduplication Â· reconciliation locking | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
-| **[SlotWise](https://github.com/issamdbg/slotwise)**<br>Real-time booking & scheduling | Buffer-isolated appointment intervals Â· OCC rescheduling Â· tokenized self-service management | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
-| **[DocuVault](https://github.com/issamdbg/docuvault)**<br>Versioned knowledge publishing | Immutable revisions Â· anti-cycle hierarchy Â· review governance Â· permission-scoped full-text search | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
-| **[RoutePulse](https://github.com/issamdbg/routepulse)**<br>Delivery dispatch & shipment tracking | Deterministic shipment FSM Â· idempotent client events Â· driver assignment security Â· privacy-safe public tracking | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
-| **[SkillPath](https://github.com/issamdbg/skillpath)**<br>Course publishing & progress-based learning | Immutable course versions Â· server-authoritative assessments Â· transactional attempt limits Â· verifiable certificates | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO |
-| **[SignalDesk](https://github.com/issamdbg/signaldesk)**<br>Incident response & service status publishing | Internal/public data separation Â· immutable first-ack timestamp Â· FSM + OCC Â· transparent MTTA/MTTR | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO |
-| **[ImpactHub](https://github.com/issamdbg/impacthub)**<br>Volunteer coordination | Atomic fair capacity allocation Â· FIFO waitlist auto-promotion Â· dual check-in/out attendance Â· immutable audit trail | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
+| **[TeamForge](https://github.com/issamdbg/teamforge)**<br>Multi-tenant project management & collaboration | Hard tenant isolation · optimistic concurrency control · transactional issue numbering · outbox + BullMQ notifications | NestJS · Next.js · Prisma · PostgreSQL · Redis · MinIO |
+| **[MarketNest](https://github.com/issamdbg/marketnest)**<br>Inventory-aware e-commerce & idempotent payments | Atomic stock reservation · server-reconciled pricing · idempotent payment webhooks · exact minor-unit money | NestJS · Next.js · Prisma · PostgreSQL · Redis · MinIO · BullMQ |
+| **[TalentBridge](https://github.com/issamdbg/talentbridge)**<br>Structured recruiting & candidate pipeline | Multi-sided RBAC · collision-free interview scheduling · blind peer scorecards · GDPR erasure & export | NestJS · Next.js · Prisma · PostgreSQL · Redis · MinIO · BullMQ |
+| **[Ledgerly](https://github.com/issamdbg/ledgerly)**<br>Reconciled personal budgeting & finance tracking | Double-entry ledger in integer minor units · transfer neutrality · CSV deduplication · reconciliation locking | NestJS · Next.js · Prisma · PostgreSQL · Redis · MinIO · BullMQ |
+| **[SlotWise](https://github.com/issamdbg/slotwise)**<br>Real-time booking & scheduling | Buffer-isolated appointment intervals · OCC rescheduling · tokenized self-service management | NestJS · Next.js · Prisma · PostgreSQL · Redis · MinIO · BullMQ |
+| **[DocuVault](https://github.com/issamdbg/docuvault)**<br>Versioned knowledge publishing | Immutable revisions · anti-cycle hierarchy · review governance · permission-scoped full-text search | NestJS · Next.js · Prisma · PostgreSQL · Redis · MinIO · BullMQ |
+| **[RoutePulse](https://github.com/issamdbg/routepulse)**<br>Delivery dispatch & shipment tracking | Deterministic shipment FSM · idempotent client events · driver assignment security · privacy-safe public tracking | NestJS · Next.js · Prisma · PostgreSQL · Redis · MinIO · BullMQ |
+| **[SkillPath](https://github.com/issamdbg/skillpath)**<br>Course publishing & progress-based learning | Immutable course versions · server-authoritative assessments · transactional attempt limits · verifiable certificates | NestJS · Next.js · Prisma · PostgreSQL · Redis · MinIO |
+| **[SignalDesk](https://github.com/issamdbg/signaldesk)**<br>Incident response & service status publishing | Internal/public data separation · immutable first-ack timestamp · FSM + OCC · transparent MTTA/MTTR | NestJS · Next.js · Prisma · PostgreSQL · Redis · MinIO |
+| **[ImpactHub](https://github.com/issamdbg/impacthub)**<br>Volunteer coordination | Atomic fair capacity allocation · FIFO waitlist auto-promotion · dual check-in/out attendance · immutable audit trail | NestJS · Next.js · Prisma · PostgreSQL · Redis · MinIO · BullMQ |
 
 ---
 
-## ðŸ§  What I Focus On
+## 🧠 What I Focus On
 
-- **Correctness under concurrency** â€” optimistic concurrency control, atomic reservations, idempotency, transactional outbox, finite state machines
-- **Security & privacy by design** â€” RBAC, data redaction, audit trails, OWASP Top 10 / ASVS alignment
-- **End-to-end ownership** â€” NestJS APIs, BullMQ workers, Next.js App Router frontends, Prisma data models, automated tests
-- **Verification discipline** â€” documented invariants, unit & integration suites with Vitest, typechecks and production builds
+- **Correctness under concurrency** — optimistic concurrency control, atomic reservations, idempotency, transactional outbox, finite state machines
+- **Security & privacy by design** — RBAC, data redaction, audit trails, OWASP Top 10 / ASVS alignment
+- **End-to-end ownership** — NestJS APIs, BullMQ workers, Next.js App Router frontends, Prisma data models, automated tests
+- **Verification discipline** — documented invariants, unit & integration suites with Vitest, typechecks and production builds
 
 ---
 
-## ðŸ§° Tech Stack
+## 🧰 Tech Stack
 
 **Languages**
 
@@ -90,7 +90,7 @@ Ten production-grade TypeScript monorepos, each built around a hard engineering 
 
 ---
 
-## ðŸ“Š GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -105,7 +105,7 @@ Ten production-grade TypeScript monorepos, each built around a hard engineering 
 
 ---
 
-## ðŸ Contribution Snake
+## 🐍 Contribution Snake
 
 <div align="center">
 
@@ -121,10 +121,10 @@ Ten production-grade TypeScript monorepos, each built around a hard engineering 
 
 <div align="center">
 
-### ðŸ“« Let's connect
+### 📫 Let's connect
 
 **issamdbg@gmail.com**
 
-Thanks for visiting â€” feel free to explore the repositories!
+Thanks for visiting — feel free to explore the repositories!
 
 </div>
