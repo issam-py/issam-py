@@ -1,22 +1,130 @@
+﻿<div align="center">
 
+<img src="assets/banner.gif" alt="ISSAM â€” Cybersecurity Ã— Full-Stack Developer" width="100%" />
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Vultr](https://img.shields.io/badge/Vultr-007BFC.svg?style=for-the-badge&logo=vultr) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Battle.net](https://img.shields.io/badge/battle.net-%2300AEFF.svg?style=for-the-badge&logo=battle.net&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=issam-py&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=issam-py&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=issam-py&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+### Cybersecurity Ã— Full-Stack Developer
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=issam-py&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+I design and build **secure, production-grade web platforms** â€” from data models and concurrency invariants to polished, accessible interfaces.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![Email](https://img.shields.io/badge/Email-issamdbg@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:issamdbg@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-issam-py-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/issam-py)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=issam-py&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=issam-py&icon=3&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ðŸ›¡ï¸ Flagship Project
+
+### [SentinelOps](https://github.com/issamdbg/sentinelops) â€” Secure Vulnerability & Log Analysis Platform
+
+> A self-hosted, defensive-security platform ("mini SIEM") where security teams register assets, ingest vulnerability scan results and application logs, and triage findings through an RBAC-protected dashboard with a tamper-evident audit trail.
+
+- **Vulnerability management** â€” CVSS 4.0 scoring, OWASP Top 10:2025 mapping, deduplication, SLA tracking
+- **Log anomaly detection** â€” brute-force, impossible-travel, privilege-escalation and rate-anomaly rules
+- **Security engineering** â€” OAuth2 + JWT rotation, TOTP MFA, RBAC, hash-chained audit log, STRIDE threat model
+- **Stack:** `FastAPI` Â· `Next.js 16` Â· `React 19` Â· `PostgreSQL 18` Â· `Redis 8` Â· `Docker` Â· `GitHub Actions`
+
+> ðŸš§ **In development** â€” architecture, security roadmap and threat model are documented in the repository.
+
+---
+
+## ðŸš€ Full-Stack Portfolio
+
+Ten production-grade TypeScript monorepos, each built around a hard engineering problem: **data integrity, concurrency, security and privacy**.
+
+| Project | Engineering Highlights | Core Stack |
+| :--- | :--- | :--- |
+| **[TeamForge](https://github.com/issamdbg/teamforge)**<br>Multi-tenant project management & collaboration | Hard tenant isolation Â· optimistic concurrency control Â· transactional issue numbering Â· outbox + BullMQ notifications | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO |
+| **[MarketNest](https://github.com/issamdbg/marketnest)**<br>Inventory-aware e-commerce & idempotent payments | Atomic stock reservation Â· server-reconciled pricing Â· idempotent payment webhooks Â· exact minor-unit money | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
+| **[TalentBridge](https://github.com/issamdbg/talentbridge)**<br>Structured recruiting & candidate pipeline | Multi-sided RBAC Â· collision-free interview scheduling Â· blind peer scorecards Â· GDPR erasure & export | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
+| **[Ledgerly](https://github.com/issamdbg/ledgerly)**<br>Reconciled personal budgeting & finance tracking | Double-entry ledger in integer minor units Â· transfer neutrality Â· CSV deduplication Â· reconciliation locking | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
+| **[SlotWise](https://github.com/issamdbg/slotwise)**<br>Real-time booking & scheduling | Buffer-isolated appointment intervals Â· OCC rescheduling Â· tokenized self-service management | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
+| **[DocuVault](https://github.com/issamdbg/docuvault)**<br>Versioned knowledge publishing | Immutable revisions Â· anti-cycle hierarchy Â· review governance Â· permission-scoped full-text search | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
+| **[RoutePulse](https://github.com/issamdbg/routepulse)**<br>Delivery dispatch & shipment tracking | Deterministic shipment FSM Â· idempotent client events Â· driver assignment security Â· privacy-safe public tracking | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
+| **[SkillPath](https://github.com/issamdbg/skillpath)**<br>Course publishing & progress-based learning | Immutable course versions Â· server-authoritative assessments Â· transactional attempt limits Â· verifiable certificates | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO |
+| **[SignalDesk](https://github.com/issamdbg/signaldesk)**<br>Incident response & service status publishing | Internal/public data separation Â· immutable first-ack timestamp Â· FSM + OCC Â· transparent MTTA/MTTR | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO |
+| **[ImpactHub](https://github.com/issamdbg/impacthub)**<br>Volunteer coordination | Atomic fair capacity allocation Â· FIFO waitlist auto-promotion Â· dual check-in/out attendance Â· immutable audit trail | NestJS Â· Next.js Â· Prisma Â· PostgreSQL Â· Redis Â· MinIO Â· BullMQ |
+
+---
+
+## ðŸ§  What I Focus On
+
+- **Correctness under concurrency** â€” optimistic concurrency control, atomic reservations, idempotency, transactional outbox, finite state machines
+- **Security & privacy by design** â€” RBAC, data redaction, audit trails, OWASP Top 10 / ASVS alignment
+- **End-to-end ownership** â€” NestJS APIs, BullMQ workers, Next.js App Router frontends, Prisma data models, automated tests
+- **Verification discipline** â€” documented invariants, unit & integration suites with Vitest, typechecks and production builds
+
+---
+
+## ðŸ§° Tech Stack
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Backend & Data**
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-FF6B35?style=for-the-badge&logo=redis&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
+
+**Frontend**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**DevOps, Security & Testing**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-2025-000000?style=for-the-badge&logo=owasp&logoColor=white)
+
+---
+
+## ðŸ“Š GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=issam-py&show_icons=true&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=38BDF8&text_color=CBD5E1&include_all_commits=true&count_private=true" alt="issam-py GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=issam-py&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=67E8F9&text_color=CBD5E1" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=issam-py&hide_border=true&background=0B1220&ring=38BDF8&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=issam-py&theme=github_dark" alt="Profile summary" width="100%" />
+
+</div>
+
+---
+
+## ðŸ Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/issam-py/issam-py/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/issam-py/issam-py/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/issam-py/issam-py/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+### ðŸ“« Let's connect
+
+**issamdbg@gmail.com**
+
+Thanks for visiting â€” feel free to explore the repositories!
+
+</div>
