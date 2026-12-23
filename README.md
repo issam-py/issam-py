@@ -16,7 +16,7 @@ I script, self-host and tinker with code — turning repetitive work into automa
 ## 🖥️ Terminal Snapshot
 
 <div align="center">
-  <img src="assets/neofetch.png" alt="ISSAM — neofetch profile card" width="94%" />
+  <img src="assets/terminal.png" alt="ISSAM — terminal session card" width="94%" />
 </div>
 
 ---
