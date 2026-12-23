@@ -7,7 +7,6 @@
 I script, self-host and tinker with code — turning repetitive work into automation, running things on my own terms, and experimenting with AI, data and design on the side.
 
 [![GitHub](https://img.shields.io/badge/GitHub-issam--py-0E7A56?style=flat-square&logo=github&logoColor=white)](https://github.com/issam-py)
-![Location](https://img.shields.io/badge/Morocco-Rif-92400E?style=flat-square&labelColor=0B2418&logo=googlemaps&logoColor=white)
 
 </div>
 
